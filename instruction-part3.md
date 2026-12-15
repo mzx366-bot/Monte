@@ -118,7 +118,7 @@ This command may require you to log in to GitHub. Refreshing your GitHub reposit
 ### Git workflow with a remote
 Now that you have a remote repository connected to you local project folder, your daily Git workflow gets the added layer of pushing your local changes once in a while. You dont have to push after every commit - only when you want changes to be visible on GitHub. For example:
 ```bash
-# starting on Part 3
+# starting on Part 3 
 
 # >>> deleting files from Part 2
 git add . # stage changes to all files in the folder at once
