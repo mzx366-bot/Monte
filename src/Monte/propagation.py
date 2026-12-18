@@ -43,3 +43,27 @@ def propagate(rng: np.random.Generator, inputs: list[tuple], function: Callable,
         
         propagated_values = function(*results)
         return propagated_values
+
+
+class Normal:
+    def __init__(self, mean: float, std: float) -> None:
+        self.mean = mean
+        self.std = std
+
+    def sample(self, rng: np.random.Generator) -> float:
+        return rng.normal(self.mean, self.std)
+    
+class Uniform:
+    def __init__(self, low: float, high: float) -> None:
+        self.low = low
+        self.high = high
+
+    def sample(self, rng: np.random.Generator) -> float:
+        return rng.uniform(self.low, self.high)
+    
+class Poisson:
+    def __init__(self, lam: float) -> None:
+        self.lam = lam
+
+    def sample(self, rng: np.random.Generator) -> int:
+        return int(rng.poisson(self.lam))
